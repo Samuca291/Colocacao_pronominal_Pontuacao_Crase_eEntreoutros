@@ -9,8 +9,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource-variable/atkinson-hyperlegible-next": "^6.0.0",
-    "@fontsource-variable/literata": "^6.0.1",
+    "@fontsource-variable/archivo": "^6.0.1",
+    "@fontsource-variable/piazzolla": "^6.0.2",
     "clsx": "2.1.1",
     "react": "19.2.6",
     "react-dom": "19.2.6",
